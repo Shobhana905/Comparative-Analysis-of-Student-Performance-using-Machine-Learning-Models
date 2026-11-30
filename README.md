@@ -1,2 +1,2 @@
 # Comparative-Analysis-of-Student-Performance-using-Machine-Learning-Models
-Utilizing machine learning models, such as Logistic Regression, Decision Tree Classifier, Random Forest Classifier, Gradient Boost Classifier, Support Vector Machine, K-Nearest Classifier, ENsemble Learning techniques, and Hyperparameter Tuning, a comparative analysis of student performance was created, achieving highest accuracy of 90.08%.
+Utilizing machine learning models, such as Logistic Regression, Decision Tree Classifier, Random Forest Classifier, Gradient Boost Classifier, Support Vector Machine, K-Nearest Classifier, Ensemble Learning techniques, and Hyperparameter Tuning, a comparative analysis of student performance was created, achieving highest accuracy of 90.08%.
